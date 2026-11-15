@@ -17,7 +17,7 @@ int main(){
         int a=edges[i][0];
         int b=edges[i][1];
         graph[a].push_back(b);
-        graph[b].push_back(a);
+        graph[b].push_back(a); 
     }
     printGraph(graph,n);
 }
